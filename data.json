@@ -1,0 +1,1224 @@
+{
+    "workout_schedule": {
+        "title": "Lịch Trình Luyện Tập Tại Nhà 3 Tháng (Không Gym, Không Cầu Lông)",
+        "description": "Tập trung cardio (chạy bộ + nhảy dây) 70-80%, strength/core 20-30%. Progressive overload: Tăng reps/thời gian mỗi 2-4 tuần.",
+        "equipment": [
+            "Xà đơn",
+            "Con lăn bụng",
+            "Dây nhảy"
+        ],
+        "principles": {
+            "frequency": "5-6 ngày/tuần, nghỉ 1-2 ngày",
+            "duration": "40-55 phút/buổi",
+            "progression": "Tháng 1: Xây nền; Tháng 2: Tăng volume; Tháng 3: Đỉnh cao",
+            "tracking": "Ghi nhật ký reps/thời gian",
+            "nutrition": "Protein 1.6g/kg, carb cho cardio, 3L nước/ngày"
+        },
+        "months": {
+            "month_1": {
+                "title": "Tháng 1: Xây Nền (Tập Trung Kỹ Thuật Và Sức Bền Cơ Bản)",
+                "goal": "Làm quen, cardio nhẹ (80% aerobic)",
+                "weeks": {
+                    "week_1": {
+                        "title": "Tuần 1",
+                        "days": {
+                            "day_1": {
+                                "date": "Thứ 2",
+                                "type": "Tại Nhà (Strength + Core)",
+                                "duration": "40 phút",
+                                "exercises": [
+                                    {
+                                        "name": "Hít đất",
+                                        "sets": 3,
+                                        "reps": 15,
+                                        "notes": "Nghỉ 60s giữa set"
+                                    },
+                                    {
+                                        "name": "Xà đơn",
+                                        "sets": 3,
+                                        "reps": 5,
+                                        "notes": "Assisted nếu cần"
+                                    },
+                                    {
+                                        "name": "Squat bodyweight",
+                                        "sets": 3,
+                                        "reps": 20,
+                                        "notes": ""
+                                    },
+                                    {
+                                        "name": "Core: Con lăn bụng",
+                                        "sets": 3,
+                                        "reps": 8,
+                                        "notes": ""
+                                    },
+                                    {
+                                        "name": "Core: Gập bụng",
+                                        "sets": 3,
+                                        "reps": 15,
+                                        "notes": ""
+                                    }
+                                ]
+                            },
+                            "day_2": {
+                                "date": "Thứ 3",
+                                "type": "Cardio (Chạy Bộ + Nhảy Dây)",
+                                "duration": "30 phút",
+                                "exercises": [
+                                    {
+                                        "name": "Chạy bộ",
+                                        "duration": "20 phút",
+                                        "intensity": "Pace chậm (5-6km/h)",
+                                        "notes": "Tập aerobic bền"
+                                    },
+                                    {
+                                        "name": "Nhảy dây",
+                                        "type": "HIIT",
+                                        "duration": "4 phút",
+                                        "structure": "20s nhanh + 40s chậm x 4 vòng",
+                                        "notes": ""
+                                    }
+                                ]
+                            },
+                            "day_3": {
+                                "date": "Thứ 4",
+                                "type": "Tại Nhà (Strength + Core)",
+                                "duration": "40 phút",
+                                "exercises": [
+                                    {
+                                        "name": "Hít đất",
+                                        "sets": 3,
+                                        "reps": 18,
+                                        "notes": "Thêm knee push-up nếu mệt"
+                                    },
+                                    {
+                                        "name": "Xà đơn",
+                                        "sets": 3,
+                                        "reps": 6,
+                                        "notes": ""
+                                    },
+                                    {
+                                        "name": "Squat",
+                                        "sets": 3,
+                                        "reps": 22,
+                                        "notes": "Thêm jump squat 1 set"
+                                    },
+                                    {
+                                        "name": "Core: Con lăn",
+                                        "sets": 3,
+                                        "reps": 10,
+                                        "notes": "Tập trung form core"
+                                    },
+                                    {
+                                        "name": "Core: Gập bụng",
+                                        "sets": 3,
+                                        "reps": 18,
+                                        "notes": ""
+                                    }
+                                ]
+                            },
+                            "day_4": {
+                                "date": "Thứ 5",
+                                "type": "Cardio (Chạy Bộ + Nhảy Dây)",
+                                "duration": "30 phút",
+                                "exercises": [
+                                    {
+                                        "name": "Chạy bộ",
+                                        "duration": "25 phút",
+                                        "intensity": "Pace trung bình",
+                                        "notes": "80% aerobic"
+                                    },
+                                    {
+                                        "name": "Nhảy dây",
+                                        "duration": "5 phút",
+                                        "intensity": "Liên tục chậm",
+                                        "notes": ""
+                                    }
+                                ]
+                            },
+                            "day_5": {
+                                "date": "Thứ 6",
+                                "type": "Tại Nhà (Light Strength + Core)",
+                                "duration": "30 phút",
+                                "exercises": [
+                                    {
+                                        "name": "Hít đất",
+                                        "sets": 3,
+                                        "reps": 15,
+                                        "notes": "Không xà để nghỉ tay"
+                                    },
+                                    {
+                                        "name": "Squat",
+                                        "sets": 3,
+                                        "reps": 20,
+                                        "notes": ""
+                                    },
+                                    {
+                                        "name": "Core: Con lăn",
+                                        "sets": 3,
+                                        "reps": 8,
+                                        "notes": ""
+                                    },
+                                    {
+                                        "name": "Core: Plank",
+                                        "sets": 3,
+                                        "duration": "20s",
+                                        "notes": "Gập bụng biến thể"
+                                    }
+                                ]
+                            },
+                            "day_6": {
+                                "date": "Thứ 7",
+                                "type": "Cardio (Chạy Bộ + Nhảy Dây)",
+                                "duration": "30 phút",
+                                "exercises": [
+                                    {
+                                        "name": "Chạy bộ",
+                                        "duration": "20 phút",
+                                        "intensity": "Pace chậm",
+                                        "notes": "Thay thế cầu lông"
+                                    },
+                                    {
+                                        "name": "Nhảy dây",
+                                        "type": "HIIT",
+                                        "duration": "4 phút",
+                                        "structure": "x 4 vòng",
+                                        "notes": ""
+                                    }
+                                ]
+                            },
+                            "day_7": {
+                                "date": "CN",
+                                "type": "Nghỉ",
+                                "duration": "0 phút",
+                                "exercises": [
+                                    {
+                                        "name": "Phục hồi",
+                                        "description": "Đi bộ nhẹ hoặc duỗi 10 phút",
+                                        "notes": ""
+                                    }
+                                ]
+                            }
+                        }
+                    },
+                    "week_2": {
+                        "title": "Tuần 2",
+                        "days": {
+                            "day_1": {
+                                "date": "Thứ 2",
+                                "type": "Tại Nhà (Strength + Core)",
+                                "duration": "40 phút",
+                                "exercises": [
+                                    {
+                                        "name": "Hít đất",
+                                        "sets": 3,
+                                        "reps": 16,
+                                        "notes": "Tăng nhẹ từ tuần 1"
+                                    },
+                                    {
+                                        "name": "Xà đơn",
+                                        "sets": 3,
+                                        "reps": 5,
+                                        "notes": ""
+                                    },
+                                    {
+                                        "name": "Squat bodyweight",
+                                        "sets": 3,
+                                        "reps": 21,
+                                        "notes": ""
+                                    },
+                                    {
+                                        "name": "Core: Con lăn bụng",
+                                        "sets": 3,
+                                        "reps": 9,
+                                        "notes": ""
+                                    },
+                                    {
+                                        "name": "Core: Gập bụng",
+                                        "sets": 3,
+                                        "reps": 16,
+                                        "notes": ""
+                                    }
+                                ]
+                            },
+                            "day_2": {
+                                "date": "Thứ 3",
+                                "type": "Cardio (Chạy Bộ + Nhảy Dây)",
+                                "duration": "32 phút",
+                                "exercises": [
+                                    {
+                                        "name": "Chạy bộ",
+                                        "duration": "22 phút",
+                                        "intensity": "Pace chậm"
+                                    },
+                                    {
+                                        "name": "Nhảy dây",
+                                        "type": "HIIT",
+                                        "duration": "4.5 phút",
+                                        "structure": "20s nhanh + 40s chậm x 4.5 vòng"
+                                    }
+                                ]
+                            },
+                            "day_3": {
+                                "date": "Thứ 4",
+                                "type": "Tại Nhà (Strength + Core)",
+                                "duration": "40 phút",
+                                "exercises": [
+                                    {
+                                        "name": "Hít đất",
+                                        "sets": 3,
+                                        "reps": 19,
+                                        "notes": ""
+                                    },
+                                    {
+                                        "name": "Xà đơn",
+                                        "sets": 3,
+                                        "reps": 6,
+                                        "notes": ""
+                                    },
+                                    {
+                                        "name": "Squat",
+                                        "sets": 3,
+                                        "reps": 23,
+                                        "notes": ""
+                                    },
+                                    {
+                                        "name": "Core: Con lăn",
+                                        "sets": 3,
+                                        "reps": 11,
+                                        "notes": ""
+                                    },
+                                    {
+                                        "name": "Core: Gập bụng",
+                                        "sets": 3,
+                                        "reps": 19,
+                                        "notes": ""
+                                    }
+                                ]
+                            },
+                            "day_4": {
+                                "date": "Thứ 5",
+                                "type": "Cardio (Chạy Bộ + Nhảy Dây)",
+                                "duration": "32 phút",
+                                "exercises": [
+                                    {
+                                        "name": "Chạy bộ",
+                                        "duration": "26 phút",
+                                        "intensity": "Pace trung bình"
+                                    },
+                                    {
+                                        "name": "Nhảy dây",
+                                        "duration": "6 phút",
+                                        "intensity": "Liên tục chậm"
+                                    }
+                                ]
+                            },
+                            "day_5": {
+                                "date": "Thứ 6",
+                                "type": "Tại Nhà (Light Strength + Core)",
+                                "duration": "32 phút",
+                                "exercises": [
+                                    {
+                                        "name": "Hít đất",
+                                        "sets": 3,
+                                        "reps": 16,
+                                        "notes": ""
+                                    },
+                                    {
+                                        "name": "Squat",
+                                        "sets": 3,
+                                        "reps": 21,
+                                        "notes": ""
+                                    },
+                                    {
+                                        "name": "Core: Con lăn",
+                                        "sets": 3,
+                                        "reps": 9,
+                                        "notes": ""
+                                    },
+                                    {
+                                        "name": "Core: Plank",
+                                        "sets": 3,
+                                        "duration": "25s",
+                                        "notes": ""
+                                    }
+                                ]
+                            },
+                            "day_6": {
+                                "date": "Thứ 7",
+                                "type": "Cardio (Chạy Bộ + Nhảy Dây)",
+                                "duration": "32 phút",
+                                "exercises": [
+                                    {
+                                        "name": "Chạy bộ",
+                                        "duration": "22 phút",
+                                        "intensity": "Pace chậm"
+                                    },
+                                    {
+                                        "name": "Nhảy dây",
+                                        "type": "HIIT",
+                                        "duration": "4.5 phút",
+                                        "structure": "x 4.5 vòng"
+                                    }
+                                ]
+                            },
+                            "day_7": {
+                                "date": "CN",
+                                "type": "Nghỉ",
+                                "duration": "0 phút",
+                                "exercises": [
+                                    {
+                                        "name": "Phục hồi",
+                                        "description": "Đi bộ nhẹ hoặc duỗi 10 phút"
+                                    }
+                                ]
+                            }
+                        }
+                    },
+                    "week_3": {
+                        "title": "Tuần 3",
+                        "progress_notes": "Tăng hít đất lên 20 reps/set; nhảy dây thêm 1 phút; core plank lên 30s",
+                        "days": {
+                            "day_1": {
+                                "date": "Thứ 2",
+                                "type": "Tại Nhà (Strength + Core)",
+                                "duration": "42 phút",
+                                "exercises": [
+                                    {
+                                        "name": "Hít đất",
+                                        "sets": 3,
+                                        "reps": 20,
+                                        "notes": "Mục tiêu tuần 3"
+                                    },
+                                    {
+                                        "name": "Xà đơn",
+                                        "sets": 3,
+                                        "reps": 6,
+                                        "notes": ""
+                                    },
+                                    {
+                                        "name": "Squat bodyweight",
+                                        "sets": 3,
+                                        "reps": 22,
+                                        "notes": ""
+                                    },
+                                    {
+                                        "name": "Core: Con lăn bụng",
+                                        "sets": 3,
+                                        "reps": 10,
+                                        "notes": ""
+                                    },
+                                    {
+                                        "name": "Core: Gập bụng",
+                                        "sets": 3,
+                                        "reps": 18,
+                                        "notes": ""
+                                    }
+                                ]
+                            },
+                            "day_2": {
+                                "date": "Thứ 3",
+                                "type": "Cardio (Chạy Bộ + Nhảy Dây)",
+                                "duration": "34 phút",
+                                "exercises": [
+                                    {
+                                        "name": "Chạy bộ",
+                                        "duration": "23 phút",
+                                        "intensity": "Pace chậm"
+                                    },
+                                    {
+                                        "name": "Nhảy dây",
+                                        "type": "HIIT",
+                                        "duration": "5 phút",
+                                        "structure": "20s nhanh + 40s chậm x 5 vòng",
+                                        "notes": "Thêm 1 phút"
+                                    }
+                                ]
+                            }
+                        }
+                    },
+                    "week_4": {
+                        "title": "Tuần 4",
+                        "progress_notes": "Kết thúc tháng 1 - đánh giá form và sức bền",
+                        "days": {
+                            "day_1": {
+                                "date": "Thứ 2",
+                                "type": "Tại Nhà (Strength + Core)",
+                                "duration": "42 phút",
+                                "exercises": [
+                                    {
+                                        "name": "Hít đất",
+                                        "sets": 3,
+                                        "reps": 20,
+                                        "notes": "Test max reps cuối tháng"
+                                    },
+                                    {
+                                        "name": "Xà đơn",
+                                        "sets": 3,
+                                        "reps": 7,
+                                        "notes": "Tăng tiến bộ"
+                                    },
+                                    {
+                                        "name": "Squat bodyweight",
+                                        "sets": 3,
+                                        "reps": 24,
+                                        "notes": ""
+                                    },
+                                    {
+                                        "name": "Core: Con lăn bụng",
+                                        "sets": 3,
+                                        "reps": 12,
+                                        "notes": ""
+                                    },
+                                    {
+                                        "name": "Core: Gập bụng",
+                                        "sets": 3,
+                                        "reps": 20,
+                                        "notes": ""
+                                    }
+                                ]
+                            }
+                        }
+                    }
+                }
+            },
+            "month_2": {
+                "title": "Tháng 2: Tăng Cường Độ (Cân Bằng 20/80, Xây Sức Mạnh Core)",
+                "goal": "Tăng reps, thêm HIIT nhảy dây (20% cao). Core mạnh hơn cho sức bền tổng",
+                "weeks": {
+                    "week_5": {
+                        "title": "Tuần 5",
+                        "days": {
+                            "day_1": {
+                                "date": "Thứ 2",
+                                "type": "Tại Nhà (Strength + Core)",
+                                "duration": "45 phút",
+                                "exercises": [
+                                    {
+                                        "name": "Hít đất",
+                                        "sets": 4,
+                                        "reps": 20,
+                                        "notes": "Biến thể diamond"
+                                    },
+                                    {
+                                        "name": "Xà đơn",
+                                        "sets": 4,
+                                        "reps": 7,
+                                        "notes": ""
+                                    },
+                                    {
+                                        "name": "Squat bodyweight + jump",
+                                        "sets": 4,
+                                        "reps": 15,
+                                        "notes": ""
+                                    },
+                                    {
+                                        "name": "Core: Con lăn bụng",
+                                        "sets": 4,
+                                        "reps": 12,
+                                        "notes": ""
+                                    },
+                                    {
+                                        "name": "Core: Gập bụng",
+                                        "sets": 4,
+                                        "reps": 20,
+                                        "notes": "Thêm warm-up nhảy dây 2 phút"
+                                    }
+                                ]
+                            },
+                            "day_2": {
+                                "date": "Thứ 3",
+                                "type": "Cardio (Chạy Bộ + Nhảy Dây)",
+                                "duration": "35 phút",
+                                "exercises": [
+                                    {
+                                        "name": "Chạy bộ",
+                                        "duration": "25 phút",
+                                        "intensity": "Pace trung bình",
+                                        "notes": "Nhịp tim 70-80%"
+                                    },
+                                    {
+                                        "name": "Nhảy dây",
+                                        "type": "HIIT",
+                                        "duration": "6 phút",
+                                        "structure": "20s nhanh + 40s chậm x 5 vòng"
+                                    }
+                                ]
+                            },
+                            "day_3": {
+                                "date": "Thứ 4",
+                                "type": "Tại Nhà (Strength + Core)",
+                                "duration": "45 phút",
+                                "exercises": [
+                                    {
+                                        "name": "Hít đất",
+                                        "sets": 4,
+                                        "reps": 22,
+                                        "notes": ""
+                                    },
+                                    {
+                                        "name": "Xà đơn",
+                                        "sets": 4,
+                                        "reps": 8,
+                                        "notes": ""
+                                    },
+                                    {
+                                        "name": "Squat",
+                                        "sets": 4,
+                                        "reps": 18,
+                                        "notes": "Thêm hold 3s"
+                                    },
+                                    {
+                                        "name": "Core: Con lăn",
+                                        "sets": 4,
+                                        "reps": 14,
+                                        "notes": "Tập tốc độ squat"
+                                    },
+                                    {
+                                        "name": "Core: Gập bụng",
+                                        "sets": 4,
+                                        "reps": 22,
+                                        "notes": "Thêm twist"
+                                    }
+                                ]
+                            },
+                            "day_4": {
+                                "date": "Thứ 5",
+                                "type": "Cardio (Chạy Bộ + Nhảy Dây)",
+                                "duration": "35 phút",
+                                "exercises": [
+                                    {
+                                        "name": "Chạy bộ",
+                                        "duration": "30 phút",
+                                        "notes": "80% bền bỉ"
+                                    },
+                                    {
+                                        "name": "Nhảy dây",
+                                        "type": "HIIT",
+                                        "duration": "4 phút",
+                                        "structure": "1 HIIT xen kẽ"
+                                    },
+                                    {
+                                        "name": "Nhảy dây chậm",
+                                        "duration": "3 phút",
+                                        "intensity": "Chậm"
+                                    }
+                                ]
+                            },
+                            "day_5": {
+                                "date": "Thứ 6",
+                                "type": "Tại Nhà (Light Strength + Core)",
+                                "duration": "35 phút",
+                                "exercises": [
+                                    {
+                                        "name": "Hít đất",
+                                        "sets": 4,
+                                        "reps": 20,
+                                        "notes": "Không xà"
+                                    },
+                                    {
+                                        "name": "Squat",
+                                        "sets": 4,
+                                        "reps": 15,
+                                        "notes": ""
+                                    },
+                                    {
+                                        "name": "Core: Con lăn",
+                                        "sets": 4,
+                                        "reps": 12,
+                                        "notes": ""
+                                    },
+                                    {
+                                        "name": "Core: Plank",
+                                        "sets": 4,
+                                        "duration": "30s",
+                                        "notes": ""
+                                    }
+                                ]
+                            },
+                            "day_6": {
+                                "date": "Thứ 7",
+                                "type": "Cardio (Chạy Bộ + Nhảy Dây)",
+                                "duration": "35 phút",
+                                "exercises": [
+                                    {
+                                        "name": "Chạy bộ",
+                                        "duration": "25 phút",
+                                        "intensity": "Pace trung bình"
+                                    },
+                                    {
+                                        "name": "Nhảy dây",
+                                        "type": "HIIT",
+                                        "duration": "6 phút",
+                                        "structure": "x 5 vòng",
+                                        "notes": "Tăng cardio"
+                                    }
+                                ]
+                            },
+                            "day_7": {
+                                "date": "CN",
+                                "type": "Nghỉ",
+                                "duration": "0 phút",
+                                "exercises": [
+                                    {
+                                        "name": "Phục hồi",
+                                        "description": "Foam roll hoặc duỗi core"
+                                    }
+                                ]
+                            }
+                        }
+                    },
+                    "week_6": {
+                        "title": "Tuần 6",
+                        "progress_notes": "Tăng nhẹ từ tuần 5, tập trung form",
+                        "days": {
+                            "day_1": {
+                                "date": "Thứ 2",
+                                "type": "Tại Nhà (Strength + Core)",
+                                "duration": "45 phút",
+                                "exercises": [
+                                    {
+                                        "name": "Hít đất",
+                                        "sets": 4,
+                                        "reps": 21,
+                                        "notes": ""
+                                    },
+                                    {
+                                        "name": "Xà đơn",
+                                        "sets": 4,
+                                        "reps": 7,
+                                        "notes": ""
+                                    },
+                                    {
+                                        "name": "Squat bodyweight + jump",
+                                        "sets": 4,
+                                        "reps": 16,
+                                        "notes": ""
+                                    },
+                                    {
+                                        "name": "Core: Con lăn bụng",
+                                        "sets": 4,
+                                        "reps": 13,
+                                        "notes": ""
+                                    },
+                                    {
+                                        "name": "Core: Gập bụng",
+                                        "sets": 4,
+                                        "reps": 21,
+                                        "notes": ""
+                                    }
+                                ]
+                            }
+                        }
+                    },
+                    "week_7": {
+                        "title": "Tuần 7",
+                        "progress_notes": "Tăng xà đơn lên 9 reps; nhảy dây HIIT x6 vòng; con lăn lên 15 reps",
+                        "days": {
+                            "day_1": {
+                                "date": "Thứ 2",
+                                "type": "Tại Nhà (Strength + Core)",
+                                "duration": "47 phút",
+                                "exercises": [
+                                    {
+                                        "name": "Hít đất",
+                                        "sets": 4,
+                                        "reps": 22,
+                                        "notes": "Mục tiêu tuần 7"
+                                    },
+                                    {
+                                        "name": "Xà đơn",
+                                        "sets": 4,
+                                        "reps": 9,
+                                        "notes": "Tiến bộ quan trọng"
+                                    },
+                                    {
+                                        "name": "Squat bodyweight + jump",
+                                        "sets": 4,
+                                        "reps": 16,
+                                        "notes": ""
+                                    },
+                                    {
+                                        "name": "Core: Con lăn bụng",
+                                        "sets": 4,
+                                        "reps": 15,
+                                        "notes": "Mục tiêu tuần 7"
+                                    },
+                                    {
+                                        "name": "Core: Gập bụng",
+                                        "sets": 4,
+                                        "reps": 22,
+                                        "notes": ""
+                                    }
+                                ]
+                            },
+                            "day_2": {
+                                "date": "Thứ 3",
+                                "type": "Cardio (Chạy Bộ + Nhảy Dây)",
+                                "duration": "37 phút",
+                                "exercises": [
+                                    {
+                                        "name": "Chạy bộ",
+                                        "duration": "26 phút",
+                                        "intensity": "Pace trung bình"
+                                    },
+                                    {
+                                        "name": "Nhảy dây",
+                                        "type": "HIIT",
+                                        "duration": "7 phút",
+                                        "structure": "20s nhanh + 40s chậm x 6 vòng",
+                                        "notes": "Mục tiêu tuần 7"
+                                    }
+                                ]
+                            }
+                        }
+                    },
+                    "week_8": {
+                        "title": "Tuần 8",
+                        "progress_notes": "Kết thúc tháng 2 - đánh giá sức mạnh core",
+                        "days": {
+                            "day_1": {
+                                "date": "Thứ 2",
+                                "type": "Tại Nhà (Strength + Core)",
+                                "duration": "47 phút",
+                                "exercises": [
+                                    {
+                                        "name": "Hít đất",
+                                        "sets": 4,
+                                        "reps": 23,
+                                        "notes": "Test sức bền"
+                                    },
+                                    {
+                                        "name": "Xà đơn",
+                                        "sets": 4,
+                                        "reps": 9,
+                                        "notes": ""
+                                    },
+                                    {
+                                        "name": "Squat bodyweight + jump",
+                                        "sets": 4,
+                                        "reps": 17,
+                                        "notes": ""
+                                    },
+                                    {
+                                        "name": "Core: Con lăn bụng",
+                                        "sets": 4,
+                                        "reps": 15,
+                                        "notes": "Test max reps"
+                                    },
+                                    {
+                                        "name": "Core: Gập bụng",
+                                        "sets": 4,
+                                        "reps": 23,
+                                        "notes": "Russian twist"
+                                    }
+                                ]
+                            }
+                        }
+                    }
+                }
+            },
+            "month_3": {
+                "title": "Tháng 3: Đỉnh Cao (Tối Ưu Hiệu Suất, Core Mạnh)",
+                "goal": "Đạt đỉnh reps, tăng tốc nhảy dây/chạy (chạy 6km+, nhảy 10 phút+)",
+                "weeks": {
+                    "week_9": {
+                        "title": "Tuần 9",
+                        "days": {
+                            "day_1": {
+                                "date": "Thứ 2",
+                                "type": "Tại Nhà (Strength + Core)",
+                                "duration": "50 phút",
+                                "exercises": [
+                                    {
+                                        "name": "Hít đất",
+                                        "sets": 4,
+                                        "reps": 25,
+                                        "notes": "Thêm clap push-up"
+                                    },
+                                    {
+                                        "name": "Xà đơn",
+                                        "sets": 4,
+                                        "reps": 10,
+                                        "notes": "Tập power"
+                                    },
+                                    {
+                                        "name": "Squat bodyweight + jump",
+                                        "sets": 4,
+                                        "reps": 20,
+                                        "notes": ""
+                                    },
+                                    {
+                                        "name": "Core: Con lăn bụng",
+                                        "sets": 4,
+                                        "reps": 15,
+                                        "notes": ""
+                                    },
+                                    {
+                                        "name": "Core: Gập bụng",
+                                        "sets": 4,
+                                        "reps": 25,
+                                        "notes": "Russian twist"
+                                    }
+                                ]
+                            },
+                            "day_2": {
+                                "date": "Thứ 3",
+                                "type": "Cardio (Chạy Bộ + Nhảy Dây)",
+                                "duration": "40 phút",
+                                "exercises": [
+                                    {
+                                        "name": "Chạy bộ",
+                                        "duration": "30 phút",
+                                        "intensity": "Pace nhanh (7-8km/h)",
+                                        "notes": "Đẩy 20% cường độ"
+                                    },
+                                    {
+                                        "name": "Nhảy dây",
+                                        "type": "HIIT",
+                                        "duration": "8 phút",
+                                        "structure": "20s nhanh + 40s chậm x 6 vòng"
+                                    }
+                                ]
+                            },
+                            "day_3": {
+                                "date": "Thứ 4",
+                                "type": "Tại Nhà (Strength + Core)",
+                                "duration": "50 phút",
+                                "exercises": [
+                                    {
+                                        "name": "Hít đất",
+                                        "sets": 4,
+                                        "reps": 28,
+                                        "notes": ""
+                                    },
+                                    {
+                                        "name": "Xà đơn",
+                                        "sets": 4,
+                                        "reps": 11,
+                                        "notes": ""
+                                    },
+                                    {
+                                        "name": "Squat",
+                                        "sets": 4,
+                                        "reps": 22,
+                                        "notes": "Hold 5s"
+                                    },
+                                    {
+                                        "name": "Core: Con lăn",
+                                        "sets": 4,
+                                        "reps": 18,
+                                        "notes": "Kết hợp core vào squat"
+                                    },
+                                    {
+                                        "name": "Core: Gập bụng",
+                                        "sets": 4,
+                                        "reps": 28,
+                                        "notes": ""
+                                    },
+                                    {
+                                        "name": "Core: Plank",
+                                        "sets": 1,
+                                        "duration": "1 phút",
+                                        "notes": ""
+                                    }
+                                ]
+                            },
+                            "day_4": {
+                                "date": "Thứ 5",
+                                "type": "Cardio (Chạy Bộ + Nhảy Dây)",
+                                "duration": "40 phút",
+                                "exercises": [
+                                    {
+                                        "name": "Chạy bộ",
+                                        "duration": "35 phút",
+                                        "notes": "Đạt 6km chạy"
+                                    },
+                                    {
+                                        "name": "Nhảy dây",
+                                        "type": "HIIT",
+                                        "duration": "6 phút",
+                                        "structure": "2 HIIT xen kẽ"
+                                    },
+                                    {
+                                        "name": "Nhảy dây nhanh",
+                                        "duration": "5 phút",
+                                        "intensity": "Nhanh"
+                                    }
+                                ]
+                            },
+                            "day_5": {
+                                "date": "Thứ 6",
+                                "type": "Tại Nhà (Light Strength + Core)",
+                                "duration": "40 phút",
+                                "exercises": [
+                                    {
+                                        "name": "Hít đất",
+                                        "sets": 4,
+                                        "reps": 25,
+                                        "notes": "Không xà"
+                                    },
+                                    {
+                                        "name": "Squat",
+                                        "sets": 4,
+                                        "reps": 20,
+                                        "notes": ""
+                                    },
+                                    {
+                                        "name": "Core: Con lăn",
+                                        "sets": 4,
+                                        "reps": 15,
+                                        "notes": ""
+                                    },
+                                    {
+                                        "name": "Core: Gập bụng",
+                                        "sets": 4,
+                                        "reps": 25,
+                                        "notes": ""
+                                    }
+                                ]
+                            },
+                            "day_6": {
+                                "date": "Thứ 7",
+                                "type": "Cardio (Chạy Bộ + Nhảy Dây)",
+                                "duration": "40 phút",
+                                "exercises": [
+                                    {
+                                        "name": "Chạy bộ",
+                                        "duration": "30 phút",
+                                        "intensity": "Pace nhanh"
+                                    },
+                                    {
+                                        "name": "Nhảy dây",
+                                        "type": "HIIT",
+                                        "duration": "8 phút",
+                                        "structure": "x 6 vòng",
+                                        "notes": "Cardio đỉnh"
+                                    }
+                                ]
+                            },
+                            "day_7": {
+                                "date": "CN",
+                                "type": "Nghỉ",
+                                "duration": "0 phút",
+                                "exercises": [
+                                    {
+                                        "name": "Phục hồi",
+                                        "description": "Đánh giá: Test hít đất max reps, nhảy dây 5 phút liên tục, chạy 5km"
+                                    }
+                                ]
+                            }
+                        }
+                    },
+                    "week_10": {
+                        "title": "Tuần 10",
+                        "progress_notes": "Duy trì cường độ, tập trung kỹ thuật",
+                        "days": {
+                            "day_1": {
+                                "date": "Thứ 2",
+                                "type": "Tại Nhà (Strength + Core)",
+                                "duration": "50 phút",
+                                "exercises": [
+                                    {
+                                        "name": "Hít đất",
+                                        "sets": 4,
+                                        "reps": 26,
+                                        "notes": "Tập trung form"
+                                    },
+                                    {
+                                        "name": "Xà đơn",
+                                        "sets": 4,
+                                        "reps": 10,
+                                        "notes": ""
+                                    },
+                                    {
+                                        "name": "Squat bodyweight + jump",
+                                        "sets": 4,
+                                        "reps": 21,
+                                        "notes": ""
+                                    },
+                                    {
+                                        "name": "Core: Con lăn bụng",
+                                        "sets": 4,
+                                        "reps": 16,
+                                        "notes": ""
+                                    },
+                                    {
+                                        "name": "Core: Gập bụng",
+                                        "sets": 4,
+                                        "reps": 26,
+                                        "notes": ""
+                                    }
+                                ]
+                            }
+                        }
+                    },
+                    "week_11": {
+                        "title": "Tuần 11",
+                        "progress_notes": "Nếu chưa đạt, giảm set nhưng tăng reps/thời gian; test core plank 2 phút",
+                        "days": {
+                            "day_1": {
+                                "date": "Thứ 2",
+                                "type": "Tại Nhà (Strength + Core)",
+                                "duration": "52 phút",
+                                "exercises": [
+                                    {
+                                        "name": "Hít đất",
+                                        "sets": 4,
+                                        "reps": 27,
+                                        "notes": "Gần max"
+                                    },
+                                    {
+                                        "name": "Xà đơn",
+                                        "sets": 4,
+                                        "reps": 12,
+                                        "notes": "Mục tiêu cuối"
+                                    },
+                                    {
+                                        "name": "Squat bodyweight + jump",
+                                        "sets": 4,
+                                        "reps": 22,
+                                        "notes": ""
+                                    },
+                                    {
+                                        "name": "Core: Con lăn bụng",
+                                        "sets": 4,
+                                        "reps": 18,
+                                        "notes": ""
+                                    },
+                                    {
+                                        "name": "Core: Gập bụng",
+                                        "sets": 4,
+                                        "reps": 27,
+                                        "notes": ""
+                                    }
+                                ]
+                            },
+                            "day_2": {
+                                "date": "Thứ 3",
+                                "type": "Cardio (Chạy Bộ + Nhảy Dây)",
+                                "duration": "42 phút",
+                                "exercises": [
+                                    {
+                                        "name": "Chạy bộ",
+                                        "duration": "32 phút",
+                                        "intensity": "Pace nhanh"
+                                    },
+                                    {
+                                        "name": "Nhảy dây",
+                                        "type": "HIIT",
+                                        "duration": "9 phút",
+                                        "structure": "20s nhanh + 40s chậm x 7 vòng"
+                                    }
+                                ]
+                            }
+                        }
+                    },
+                    "week_12": {
+                        "title": "Tuần 12",
+                        "progress_notes": "Kết thúc chương trình - Test cuối: Chạy 6km dưới 30 phút + nhảy dây 10 phút",
+                        "days": {
+                            "day_1": {
+                                "date": "Thứ 2",
+                                "type": "Tại Nhà (Strength + Core)",
+                                "duration": "52 phút",
+                                "exercises": [
+                                    {
+                                        "name": "Hít đất",
+                                        "sets": 4,
+                                        "reps": 30,
+                                        "notes": "Test max reps cuối chương trình"
+                                    },
+                                    {
+                                        "name": "Xà đơn",
+                                        "sets": 4,
+                                        "reps": 12,
+                                        "notes": "Mục tiêu đạt được"
+                                    },
+                                    {
+                                        "name": "Squat bodyweight + jump",
+                                        "sets": 4,
+                                        "reps": 23,
+                                        "notes": ""
+                                    },
+                                    {
+                                        "name": "Core: Con lăn bụng",
+                                        "sets": 4,
+                                        "reps": 20,
+                                        "notes": "Test sức bền core"
+                                    },
+                                    {
+                                        "name": "Core: Gập bụng",
+                                        "sets": 4,
+                                        "reps": 30,
+                                        "notes": "Kết thúc mạnh mẽ"
+                                    },
+                                    {
+                                        "name": "Core: Plank",
+                                        "sets": 1,
+                                        "duration": "2 phút",
+                                        "notes": "Test cuối chương trình"
+                                    }
+                                ]
+                            },
+                            "day_2": {
+                                "date": "Thứ 3",
+                                "type": "Cardio (Final Test)",
+                                "duration": "45 phút",
+                                "exercises": [
+                                    {
+                                        "name": "Chạy bộ",
+                                        "duration": "35 phút",
+                                        "intensity": "Test 6km dưới 30 phút",
+                                        "notes": "Kết quả cuối chương trình"
+                                    },
+                                    {
+                                        "name": "Nhảy dây",
+                                        "duration": "10 phút",
+                                        "intensity": "Liên tục nhanh",
+                                        "notes": "Test endurance"
+                                    }
+                                ]
+                            },
+                            "day_7": {
+                                "date": "CN",
+                                "type": "Kết Thúc Chương Trình",
+                                "duration": "0 phút",
+                                "exercises": [
+                                    {
+                                        "name": "Đánh Giá Cuối",
+                                        "description": "Ghi nhận tiến bộ: Hít đất (từ 15→30+ reps), Xà đơn (5→12+ reps), Chạy bộ (20→35+ phút), Core (30s→2+ phút)",
+                                        "notes": "Chúc mừng hoàn thành! Lên kế hoạch tiếp theo."
+                                    }
+                                ]
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "injury_prevention": {
+            "notes": [
+                "Bắt đầu nhảy dây chậm để tránh đau đầu gối",
+                "Thay con lăn bằng leg raises nếu đau lưng",
+                "Nghỉ nếu đau khớp, tham khảo bác sĩ",
+                "Warm-up 5 phút trước mỗi buổi strength",
+                "Cool-down duỗi 5 phút sau cardio"
+            ]
+        },
+        "integration_tips": {
+            "micro_habits": "Kết hợp nhảy dây vào thói quen nhỏ (đi bộ gọi điện, đứng dậy mỗi giờ)",
+            "tracking_apps": [
+                "Google Fit",
+                "Strava",
+                "MyFitnessPal"
+            ],
+            "step_goal": "10.000 bước/ngày ngoài lịch tập"
+        },
+        "final_goals": {
+            "strength": "Hít đất 30+/set, Xà đơn 12+, Squat jump 25+/set",
+            "core": "Con lăn 20+ reps, Plank 2+ phút, Gập bụng 30+/set",
+            "cardio": "Chạy 6km dưới 30 phút, Nhảy dây 10 phút liên tục",
+            "overall": "Tăng NEAT 200-400 calo/ngày, cải thiện sức bền tổng thể"
+        }
+    }
+}

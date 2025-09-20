@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lịch Trình Luyện Tập 3 Tháng</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-dumbbell"></i>
+                    <h1>Workout 3 Tháng</h1>
+                </div>
+                <nav class="nav">
+                    <a href="#overview" class="nav-link">Tổng quan</a>
+                    <a href="#month1" class="nav-link">Tháng 1</a>
+                    <a href="#month2" class="nav-link">Tháng 2</a>
+                    <a href="#month3" class="nav-link">Tháng 3</a>
+                    <a href="#goals" class="nav-link">Mục tiêu</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main class="main">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h2 class="hero-title">Lịch Trình Luyện Tập Tại Nhà 3 Tháng</h2>
+                    <p class="hero-subtitle">Không Gym, Không Cầu Lông - Tập trung Cardio & Strength Training</p>
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <i class="fas fa-calendar-alt"></i>
+                            <span>12 Tuần</span>
+                        </div>
+                        <div class="stat">
+                            <i class="fas fa-clock"></i>
+                            <span>40-55 phút/buổi</span>
+                        </div>
+                        <div class="stat">
+                            <i class="fas fa-fire"></i>
+                            <span>5-6 ngày/tuần</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Overview Section -->
+        <section id="overview" class="overview">
+            <div class="container">
+                <h2 class="section-title">
+                    <i class="fas fa-info-circle"></i>
+                    Tổng Quan Chương Trình
+                </h2>
+
+                <div class="overview-grid">
+                    <div class="overview-card">
+                        <h3><i class="fas fa-bullseye"></i> Mục Tiêu</h3>
+                        <p>Tập trung cardio (chạy bộ + nhảy dây) 70-80%, strength/core 20-30%. Progressive overload:
+                            Tăng reps/thời gian mỗi 2-4 tuần.</p>
+                    </div>
+
+                    <div class="overview-card">
+                        <h3><i class="fas fa-tools"></i> Thiết Bị Cần Thiết</h3>
+                        <ul class="equipment-list">
+                            <li><i class="fas fa-grip-horizontal"></i> Xà đơn</li>
+                            <li><i class="fas fa-circle"></i> Con lăn bụng</li>
+                            <li><i class="fas fa-link"></i> Dây nhảy</li>
+                        </ul>
+                    </div>
+
+                    <div class="overview-card">
+                        <h3><i class="fas fa-chart-line"></i> Tiến Trình</h3>
+                        <div class="progression">
+                            <div class="progress-item">
+                                <span class="month">Tháng 1</span>
+                                <span class="desc">Xây nền</span>
+                            </div>
+                            <div class="progress-item">
+                                <span class="month">Tháng 2</span>
+                                <span class="desc">Tăng volume</span>
+                            </div>
+                            <div class="progress-item">
+                                <span class="month">Tháng 3</span>
+                                <span class="desc">Đỉnh cao</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="overview-card">
+                        <h3><i class="fas fa-utensils"></i> Dinh Dưỡng</h3>
+                        <ul class="nutrition-list">
+                            <li>Protein: 1.6g/kg cơ thể</li>
+                            <li>Carb cho cardio</li>
+                            <li>3L nước/ngày</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Month 1 Section -->
+        <section id="month1" class="month-section month1">
+            <div class="container">
+                <h2 class="section-title">
+                    <i class="fas fa-calendar-week"></i>
+                    Tháng 1: Xây Nền
+                </h2>
+                <p class="month-description">Tập Trung Kỹ Thuật Và Sức Bền Cơ Bản - Làm quen, cardio nhẹ (80% aerobic)
+                </p>
+
+                <div class="weeks-container" id="month1-weeks">
+                    <!-- Weeks will be dynamically loaded -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Month 2 Section -->
+        <section id="month2" class="month-section month2">
+            <div class="container">
+                <h2 class="section-title">
+                    <i class="fas fa-chart-line"></i>
+                    Tháng 2: Tăng Cường Độ
+                </h2>
+                <p class="month-description">Cân Bằng 20/80, Xây Sức Mạnh Core - Tăng reps, thêm HIIT nhảy dây (20% cao)
+                </p>
+
+                <div class="weeks-container" id="month2-weeks">
+                    <!-- Weeks will be dynamically loaded -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Month 3 Section -->
+        <section id="month3" class="month-section month3">
+            <div class="container">
+                <h2 class="section-title">
+                    <i class="fas fa-trophy"></i>
+                    Tháng 3: Đỉnh Cao
+                </h2>
+                <p class="month-description">Tối Ưu Hiệu Suất, Core Mạnh - Đạt đỉnh reps, tăng tốc nhảy dây/chạy</p>
+
+                <div class="weeks-container" id="month3-weeks">
+                    <!-- Weeks will be dynamically loaded -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Goals Section -->
+        <section id="goals" class="goals-section">
+            <div class="container">
+                <h2 class="section-title">
+                    <i class="fas fa-flag-checkered"></i>
+                    Mục Tiêu Cuối Chương Trình
+                </h2>
+
+                <div class="goals-grid">
+                    <div class="goal-card strength">
+                        <h3><i class="fas fa-dumbbell"></i> Strength</h3>
+                        <ul>
+                            <li>Hít đất: 30+/set</li>
+                            <li>Xà đơn: 12+</li>
+                            <li>Squat jump: 25+/set</li>
+                        </ul>
+                    </div>
+
+                    <div class="goal-card core">
+                        <h3><i class="fas fa-circle-dot"></i> Core</h3>
+                        <ul>
+                            <li>Con lăn: 20+ reps</li>
+                            <li>Plank: 2+ phút</li>
+                            <li>Gập bụng: 30+/set</li>
+                        </ul>
+                    </div>
+
+                    <div class="goal-card cardio">
+                        <h3><i class="fas fa-heart"></i> Cardio</h3>
+                        <ul>
+                            <li>Chạy 6km dưới 30 phút</li>
+                            <li>Nhảy dây 10 phút liên tục</li>
+                        </ul>
+                    </div>
+
+                    <div class="goal-card overall">
+                        <h3><i class="fas fa-star"></i> Tổng Thể</h3>
+                        <ul>
+                            <li>Tăng NEAT 200-400 calo/ngày</li>
+                            <li>Cải thiện sức bền tổng thể</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Safety Section -->
+        <section class="safety-section">
+            <div class="container">
+                <h2 class="section-title">
+                    <i class="fas fa-shield-alt"></i>
+                    Phòng Tránh Chấn Thương
+                </h2>
+
+                <div class="safety-tips">
+                    <div class="tip">
+                        <i class="fas fa-exclamation-triangle"></i>
+                        <p>Bắt đầu nhảy dây chậm để tránh đau đầu gối</p>
+                    </div>
+                    <div class="tip">
+                        <i class="fas fa-exclamation-triangle"></i>
+                        <p>Thay con lăn bằng leg raises nếu đau lưng</p>
+                    </div>
+                    <div class="tip">
+                        <i class="fas fa-exclamation-triangle"></i>
+                        <p>Nghỉ nếu đau khớp, tham khảo bác sĩ</p>
+                    </div>
+                    <div class="tip">
+                        <i class="fas fa-fire"></i>
+                        <p>Warm-up 5 phút trước mỗi buổi strength</p>
+                    </div>
+                    <div class="tip">
+                        <i class="fas fa-snowflake"></i>
+                        <p>Cool-down duỗi 5 phút sau cardio</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Workout Program. Thiết kế cho lối sống khỏe mạnh.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
