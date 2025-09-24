@@ -1,0 +1,143 @@
+{
+    "date": "2025-09-24",
+    "timeline": [
+        {
+            "time": "05:00",
+            "activity": "Thức dậy",
+            "duration": "0 phút",
+            "details": "Bắt đầu ngày mới, chuẩn bị tinh thần."
+        },
+        {
+            "time": "05:00 - 06:00",
+            "activity": "Tập thể dục",
+            "duration": "60 phút",
+            "details": "Thực hiện kế hoạch tập luyện (theo plan cá nhân, ví dụ: chạy bộ, yoga, hoặc gym)."
+        },
+        {
+            "time": "06:15 - 06:30",
+            "activity": "Chuẩn bị bữa sáng",
+            "duration": "15 phút",
+            "details": "Chuẩn bị món ăn sáng nhẹ, lành mạnh (ví dụ: trứng, bánh mì, sinh tố)."
+        },
+        {
+            "time": "06:30 - 06:45",
+            "activity": "Tắm rửa và chải chuốt",
+            "duration": "15 phút",
+            "details": "Tắm, thay đồ, chăm sóc cá nhân để sẵn sàng cho ngày mới."
+        },
+        {
+            "time": "06:45 - 07:30",
+            "activity": "Uống cà phê, ăn sáng, nghe tin tức",
+            "duration": "45 phút",
+            "details": "Thưởng thức cà phê, ăn sáng, nghe tin tức nhẹ (radio, podcast, hoặc đọc báo)."
+        },
+        {
+            "time": "07:30 - 08:00",
+            "activity": "Chuẩn bị cho công việc",
+            "duration": "30 phút",
+            "details": "Sắp xếp không gian làm việc, kiểm tra email, lập danh sách công việc."
+        },
+        {
+            "time": "08:00 - 11:00",
+            "activity": "Làm việc cho dự án KATCHX",
+            "duration": "180 phút",
+            "details": "Tập trung làm việc theo phương pháp Pomodoro (25 phút làm, 5 phút nghỉ, lặp lại). Hoàn thành các nhiệm vụ quan trọng nhất của dự án."
+        },
+        {
+            "time": "11:00 - 11:30",
+            "activity": "Chuẩn bị bữa trưa",
+            "duration": "30 phút",
+            "details": "Chuẩn bị món ăn trưa (có thể là salad, cơm, hoặc món đã chuẩn bị trước)."
+        },
+        {
+            "time": "11:30 - 12:30",
+            "activity": "Ăn trưa",
+            "duration": "60 phút",
+            "details": "Thưởng thức bữa trưa, có thể trò chuyện nhẹ hoặc nghỉ ngơi."
+        },
+        {
+            "time": "12:30 - 12:45",
+            "activity": "Dọn dẹp và nghỉ ngơi",
+            "duration": "15 phút",
+            "details": "Dọn dẹp bàn ăn, rửa bát, thư giãn ngắn để tái tạo năng lượng."
+        },
+        {
+            "time": "12:45 - 14:45",
+            "activity": "Tiếp tục làm việc cho dự án KATCHX",
+            "duration": "120 phút",
+            "details": "Tiếp tục làm việc theo phương pháp Pomodoro, tập trung vào các nhiệm vụ tiếp theo."
+        },
+        {
+            "time": "14:45 - 15:45",
+            "activity": "Học tiếng Anh",
+            "duration": "60 phút",
+            "details": "Học từ vựng, ngữ pháp, hoặc thực hành nghe/nói (sử dụng ứng dụng như Duolingo, xem video tiếng Anh, hoặc làm bài tập)."
+        },
+        {
+            "time": "15:45 - 16:00",
+            "activity": "Di chuyển đến nhà Bình",
+            "duration": "15 phút",
+            "details": "Di chuyển đến nhà Bình, chuẩn bị tâm lý cho các công việc tiếp theo."
+        },
+        {
+            "time": "16:00 - 16:30",
+            "activity": "Đi chợ (nếu cần)",
+            "duration": "30 phút",
+            "details": "Mua nguyên liệu cần thiết cho bữa tối và bữa trưa hôm sau."
+        },
+        {
+            "time": "16:30 - 18:00",
+            "activity": "Chuẩn bị và nấu bữa tối, bữa trưa hôm sau",
+            "duration": "90 phút",
+            "details": "Chuẩn bị nguyên liệu, nấu các món cho bữa tối và bữa trưa ngày mai. Đảm bảo hoàn thành trước 18:00."
+        },
+        {
+            "time": "18:00 - 19:00",
+            "activity": "Giải trí và đợi Bình về",
+            "duration": "60 phút",
+            "details": "Thư giãn, xem TV, đọc sách nhẹ, hoặc trò chuyện."
+        },
+        {
+            "time": "19:00 - 20:00",
+            "activity": "Ăn tối và dọn dẹp",
+            "duration": "60 phút",
+            "details": "Ăn tối cùng Bình, sau đó dọn dẹp bàn ăn và bếp."
+        },
+        {
+            "time": "20:00 - 20:30",
+            "activity": "Di chuyển về nhà",
+            "duration": "30 phút",
+            "details": "Di chuyển từ nhà Bình về nhà mình."
+        },
+        {
+            "time": "20:30 - 21:00",
+            "activity": "Tắm rửa",
+            "duration": "30 phút",
+            "details": "Tắm và chăm sóc cá nhân để thư giãn sau ngày dài."
+        },
+        {
+            "time": "21:00 - 22:30",
+            "activity": "Làm việc cho KATCHX hoặc portfolio/side hustle",
+            "duration": "90 phút",
+            "details": "Tập trung làm việc cho dự án KATCHX, portfolio, hoặc side hustle tùy theo ưu tiên."
+        },
+        {
+            "time": "22:30 - 22:45",
+            "activity": "Tập thể dục nhẹ",
+            "duration": "15 phút",
+            "details": "Thực hiện các bài tập nhẹ như stretching hoặc đi bộ nhẹ để thư giãn cơ thể."
+        },
+        {
+            "time": "22:45 - 23:00",
+            "activity": "Đọc sách",
+            "duration": "15 phút",
+            "details": "Đọc sách (tiểu thuyết, sách phát triển bản thân, hoặc tài liệu chuyên môn)."
+        },
+        {
+            "time": "23:00 - 23:15",
+            "activity": "Viết nhật ký và tổng hợp ngày",
+            "duration": "15 phút",
+            "details": "Ghi lại suy nghĩ, thành tựu trong ngày, và lập kế hoạch sơ bộ cho ngày hôm sau."
+        }
+    ]
+}

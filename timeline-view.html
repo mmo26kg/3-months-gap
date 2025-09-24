@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lịch Trình Ngày 24/09/2025</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Roboto', sans-serif;
+            background: linear-gradient(135deg, #ece9e6, #ffffff);
+            color: #2c3e50;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 3rem auto;
+            padding: 0 1.5rem;
+        }
+
+        .header {
+            text-align: center;
+            padding: 2.5rem;
+            background: linear-gradient(45deg, #3498db, #2c3e50);
+            color: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            margin-bottom: 2rem;
+        }
+
+        .header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        .timeline {
+            position: relative;
+            padding: 2rem 0;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 50px;
+            width: 4px;
+            height: 100%;
+            background: #3498db;
+            border-radius: 2px;
+        }
+
+        .timeline-item {
+            position: relative;
+            margin-bottom: 2rem;
+            padding-left: 80px;
+            opacity: 0;
+            animation: fadeIn 0.5s ease forwards;
+            animation-delay: calc(0.1s * var(--index));
+        }
+
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            top: 10px;
+            left: 43px;
+            width: 16px;
+            height: 16px;
+            background: #fff;
+            border: 3px solid #3498db;
+            border-radius: 50%;
+            z-index: 1;
+        }
+
+        .timeline-item:hover {
+            transform: translateY(-5px);
+            transition: transform 0.3s ease;
+        }
+
+        .timeline-content {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            transition: box-shadow 0.3s ease;
+        }
+
+        .timeline-content:hover {
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        .time {
+            font-weight: 500;
+            font-size: 1.2rem;
+            color: #3498db;
+            margin-bottom: 0.5rem;
+        }
+
+        .activity h3 {
+            margin: 0;
+            font-size: 1.4rem;
+            color: #2c3e50;
+            font-weight: 500;
+        }
+
+        .activity p {
+            margin: 0.5rem 0;
+            color: #34495e;
+            font-size: 1rem;
+        }
+
+        .duration {
+            font-style: italic;
+            color: #7f8c8d;
+            font-size: 0.9rem;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 1.8rem;
+            }
+
+            .timeline::before {
+                left: 30px;
+            }
+
+            .timeline-item {
+                padding-left: 60px;
+            }
+
+            .timeline-item::before {
+                left: 23px;
+            }
+
+            .timeline-content {
+                padding: 1rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .header h1 {
+                font-size: 1.5rem;
+            }
+
+            .timeline::before {
+                left: 20px;
+            }
+
+            .timeline-item {
+                padding-left: 50px;
+            }
+
+            .timeline-item::before {
+                left: 13px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Lịch Trình Ngày 24/09/2025</h1>
+        </div>
+        <div class="timeline">
+            <div class="timeline-item" style="--index: 1;">
+                <div class="timeline-content">
+                    <div class="time">05:00</div>
+                    <div class="activity">
+                        <h3>Thức dậy</h3>
+                        <p>Bắt đầu ngày mới, chuẩn bị tinh thần.</p>
+                        <p class="duration">Thời gian: 0 phút</p>
+                    </div>
+                </div>
+            </div>
+            <div class="timeline-item" style="--index: 2;">
+                <div class="timeline-content">
+                    <div class="time">05:00 - 06:00</div>
+                    <div class="activity">
+                        <h3>Tập thể dục</h3>
+                        <p>Thực hiện kế hoạch tập luyện (theo plan cá nhân, ví dụ: chạy bộ, yoga, hoặc gym).</p>
+                        <p class="duration">Thời gian: 60 phút</p>
+                    </div>
+                </div>
+            </div>
+            <div class="timeline-item" style="--index: 3;">
+                <div class="timeline-content">
+                    <div class="time">06:15 - 06:30</div>
+                    <div class="activity">
+                        <h3>Chuẩn bị bữa sáng</h3>
+                        <p>Chuẩn bị món ăn sáng nhẹ, lành mạnh (ví dụ: trứng, bánh mì, sinh tố).</p>
+                        <p class="duration">Thời gian: 15 phút</p>
+                    </div>
+                </div>
+            </div>
+            <div class="timeline-item" style="--index: 4;">
+                <div class="timeline-content">
+                    <div class="time">06:30 - 06:45</div>
+                    <div class="activity">
+                        <h3>Tắm rửa và chải chuốt</h3>
+                        <p>Tắm, thay đồ, chăm sóc cá nhân để sẵn sàng cho ngày mới.</p>
+                        <p class="duration">Thời gian: 15 phút</p>
+                    </div>
+                </div>
+            </div>
+            <div class="timeline-item" style="--index: 5;">
+                <div class="timeline-content">
+                    <div class="time">06:45 - 07:30</div>
+                    <div class="activity">
+                        <h3>Uống cà phê, ăn sáng, nghe tin tức</h3>
+                        <p>Thưởng thức cà phê, ăn sáng, nghe tin tức nhẹ (radio, podcast, hoặc đọc báo).</p>
+                        <p class="duration">Thời gian: 45 phút</p>
+                    </div>
+                </div>
+            </div>
+            <div class="timeline-item" style="--index: 6;">
+                <div class="timeline-content">
+                    <div class="time">07:30 - 08:00</div>
+                    <div class="activity">
+                        <h3>Chuẩn bị cho công việc</h3>
+                        <p>Sắp xếp không gian làm việc, kiểm tra email, lập danh sách công việc.</p>
+                        <p class="duration">Thời gian: 30 phút</p>
+                    </div>
+                </div>
+            </div>
+            <div class="timeline-item" style="--index: 7;">
+                <div class="timeline-content">
+                    <div class="time">08:00 - 11:00</div>
+                    <div class="activity">
+                        <h3>Làm việc cho dự án KATCHX</h3>
+                        <p>Tập trung làm việc theo phương pháp Pomodoro (25 phút làm, 5 phút nghỉ, lặp lại). Hoàn thành
+                            các nhiệm vụ quan trọng nhất của dự án.</p>
+                        <p class="duration">Thời gian: 180 phút</p>
+                    </div>
+                </div>
+            </div>
+            <div class="timeline-item" style="--index: 8;">
+                <div class="timeline-content">
+                    <div class="time">11:00 - 11:30</div>
+                    <div class="activity">
+                        <h3>Chuẩn bị bữa trưa</h3>
+                        <p>Chuẩn bị món ăn trưa (có thể là salad, cơm, hoặc món đã chuẩn bị trước).</p>
+                        <p class="duration">Thời gian: 30 phút</p>
+                    </div>
+                </div>
+            </div>
+            <div class="timeline-item" style="--index: 9;">
+                <div class="timeline-content">
+                    <div class="time">11:30 - 12:30</div>
+                    <div class="activity">
+                        <h3>Ăn trưa</h3>
+                        <p>Thưởng thức bữa trưa, có thể trò chuyện nhẹ hoặc nghỉ ngơi.</p>
+                        <p class="duration">Thời gian: 60 phút</p>
+                    </div>
+                </div>
+            </div>
+            <div class="timeline-item" style="--index: 10;">
+                <div class="timeline-content">
+                    <div class="time">12:30 - 12:45</div>
+                    <div class="activity">
+                        <h3>Dọn dẹp và nghỉ ngơi</h3>
+                        <p>Dọn dẹp bàn ăn, rửa bát, thư giãn ngắn để tái tạo năng lượng.</p>
+                        <p class="duration">Thời gian: 15 phút</p>
+                    </div>
+                </div>
+            </div>
+            <div class="timeline-item" style="--index: 11;">
+                <div class="timeline-content">
+                    <div class="time">12:45 - 14:45</div>
+                    <div class="activity">
+                        <h3>Tiếp tục làm việc cho dự án KATCHX</h3>
+                        <p>Tiếp tục làm việc theo phương pháp Pomodoro, tập trung vào các nhiệm vụ tiếp theo.</p>
+                        <p class="duration">Thời gian: 120 phút</p>
+                    </div>
+                </div>
+            </div>
+            <div class="timeline-item" style="--index: 12;">
+                <div class="timeline-content">
+                    <div class="time">14:45 - 15:45</div>
+                    <div class="activity">
+                        <h3>Học tiếng Anh</h3>
+                        <p>Học từ vựng, ngữ pháp, hoặc thực hành nghe/nói (sử dụng ứng dụng như Duolingo, xem video
+                            tiếng Anh, hoặc làm bài tập).</p>
+                        <p class="duration">Thời gian: 60 phút</p>
+                    </div>
+                </div>
+            </div>
+            <div class="timeline-item" style="--index: 13;">
+                <div class="timeline-content">
+                    <div class="time">15:45 - 16:00</div>
+                    <div class="activity">
+                        <h3>Di chuyển đến nhà Bình</h3>
+                        <p>Di chuyển đến nhà Bình, chuẩn bị tâm lý cho các công việc tiếp theo.</p>
+                        <p class="duration">Thời gian: 15 phút</p>
+                    </div>
+                </div>
+            </div>
+            <div class="timeline-item" style="--index: 14;">
+                <div class="timeline-content">
+                    <div class="time">16:00 - 16:30</div>
+                    <div class="activity">
+                        <h3>Đi chợ (nếu cần)</h3>
+                        <p>Mua nguyên liệu cần thiết cho bữa tối và bữa trưa hôm sau.</p>
+                        <p class="duration">Thời gian: 30 phút</p>
+                    </div>
+                </div>
+            </div>
+            <div class="timeline-item" style="--index: 15;">
+                <div class="timeline-content">
+                    <div class="time">16:30 - 18:00</div>
+                    <div class="activity">
+                        <h3>Chuẩn bị và nấu bữa tối, bữa trưa hôm sau</h3>
+                        <p>Chuẩn bị nguyên liệu, nấu các món cho bữa tối và bữa trưa ngày mai. Đảm bảo hoàn thành trước
+                            18:00.</p>
+                        <p class="duration">Thời gian: 90 phút</p>
+                    </div>
+                </div>
+            </div>
+            <div class="timeline-item" style="--index: 16;">
+                <div class="timeline-content">
+                    <div class="time">18:00 - 19:00</div>
+                    <div class="activity">
+                        <h3>Giải trí và đợi Bình về</h3>
+                        <p>Thư giãn, xem TV, đọc sách nhẹ, hoặc trò chuyện.</p>
+                        <p class="duration">Thời gian: 60 phút</p>
+                    </div>
+                </div>
+            </div>
+            <div class="timeline-item" style="--index: 17;">
+                <div class="timeline-content">
+                    <div class="time">19:00 - 20:00</div>
+                    <div class="activity">
+                        <h3>Ăn tối và dọn dẹp</h3>
+                        <p>Ăn tối cùng Bình, sau đó dọn dẹp bàn ăn và bếp.</p>
+                        <p class="duration">Thời gian: 60 phút</p>
+                    </div>
+                </div>
+            </div>
+            <div class="timeline-item" style="--index: 18;">
+                <div class="timeline-content">
+                    <div class="time">20:00 - 20:30</div>
+                    <div class="activity">
+                        <h3>Di chuyển về nhà</h3>
+                        <p>Di chuyển từ nhà Bình về nhà mình.</p>
+                        <p class="duration">Thời gian: 30 phút</p>
+                    </div>
+                </div>
+            </div>
+            <div class="timeline-item" style="--index: 19;">
+                <div class="timeline-content">
+                    <div class="time">20:30 - 21:00</div>
+                    <div class="activity">
+                        <h3>Tắm rửa</h3>
+                        <p>Tắm và chăm sóc cá nhân để thư giãn sau ngày dài.</p>
+                        <p class="duration">Thời gian: 30 phút</p>
+                    </div>
+                </div>
+            </div>
+            <div class="timeline-item" style="--index: 20;">
+                <div class="timeline-content">
+                    <div class="time">21:00 - 22:30</div>
+                    <div class="activity">
+                        <h3>Làm việc cho KATCHX hoặc portfolio/side hustle</h3>
+                        <p>Tập trung làm việc cho dự án KATCHX, portfolio, hoặc side hustle tùy theo ưu tiên.</p>
+                        <p class="duration">Thời gian: 90 phút</p>
+                    </div>
+                </div>
+            </div>
+            <div class="timeline-item" style="--index: 21;">
+                <div class="timeline-content">
+                    <div class="time">22:30 - 22:45</div>
+                    <div class="activity">
+                        <h3>Tập thể dục nhẹ</h3>
+                        <p>Thực hiện các bài tập nhẹ như stretching hoặc đi bộ nhẹ để thư giãn cơ thể.</p>
+                        <p class="duration">Thời gian: 15 phút</p>
+                    </div>
+                </div>
+            </div>
+            <div class="timeline-item" style="--index: 22;">
+                <div class="timeline-content">
+                    <div class="time">22:45 - 23:00</div>
+                    <div class="activity">
+                        <h3>Đọc sách</h3>
+                        <p>Đọc sách (tiểu thuyết, sách phát triển bản thân, hoặc tài liệu chuyên môn).</p>
+                        <p class="duration">Thời gian: 15 phút</p>
+                    </div>
+                </div>
+            </div>
+            <div class="timeline-item" style="--index: 23;">
+                <div class="timeline-content">
+                    <div class="time">23:00 - 23:15</div>
+                    <div class="activity">
+                        <h3>Viết nhật ký và tổng hợp ngày</h3>
+                        <p>Ghi lại suy nghĩ, thành tựu trong ngày, và lập kế hoạch sơ bộ cho ngày hôm sau.</p>
+                        <p class="duration">Thời gian: 15 phút</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
